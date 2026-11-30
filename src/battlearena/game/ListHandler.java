@@ -24,14 +24,10 @@ public class ListHandler {
     }
 
     public static List<Fighter> removePlayerChoice(List<Fighter> availableFighters, Fighter humanFighter) {
-        for (Fighter fighter : availableFighters) {
-            if (humanFighter.equals(fighter)) {
-                availableFighters.remove(fighter);
+                availableFighters.remove(humanFighter);
                 return availableFighters;
             }
-        }
-        return null;
-    }
+
 
     public void printFighterTypes() {
         int counter = 1;

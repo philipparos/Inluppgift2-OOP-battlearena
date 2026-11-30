@@ -25,7 +25,7 @@ public class GameSetUp {
 
     public CPUPlayer createCPUPlayer(ListHandler listHandler) {
         List<Fighter> copiedList = listHandler.availableFighters();
-        List<Fighter> shorterList = listHandler.removePlayerChoice(copiedList,chosenPlayerFighter);
+        List<Fighter> shorterList = ListHandler.removePlayerChoice(copiedList,chosenPlayerFighter);
 
         Random random = new Random();
         int randomIndex = random.nextInt(shorterList.size());

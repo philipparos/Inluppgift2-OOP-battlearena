@@ -76,7 +76,8 @@ public class GameLogic {
             try {
                 Thread.sleep(1500);
             } catch (InterruptedException e) {
-                System.out.println(e.getMessage());
+                Thread.currentThread().interrupt();
+                System.out.println("Game interrupted: " + e.getMessage());
             }
 
             isPlayerTurn = !isPlayerTurn;

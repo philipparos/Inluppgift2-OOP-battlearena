@@ -110,8 +110,7 @@ public class BattlePrinter {
     public String buildFighterChoiceString(Player human, CPUPlayer CPU) {
         return human
                 + "#"
-                + CPU
-                + "#";
+                + CPU;
     }
 
     public void printMatchConclusion(Fighter winner, Fighter loser) {
