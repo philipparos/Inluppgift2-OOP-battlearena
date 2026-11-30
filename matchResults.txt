@@ -100,3 +100,57 @@ Computer picked Hunter
 Mage wins! 
 Hunter died!
 
+Emily picked Mage
+Computer picked Hunter
+
+Mage wins! 
+Hunter died!
+
+Adam picked Warrior
+Computer picked Mage
+
+Warrior wins! 
+Mage died!
+
+Ronja picked Hunter
+Computer picked Warrior#
+
+Hunter wins! 
+Warrior died!
+
+Roger picked Mage
+Computer picked Warrior#
+
+Warrior wins! 
+Mage died!
+
+Rickarad picked Warrior
+Computer picked Hunter#
+
+Warrior wins! 
+Hunter died!
+
+Ragge picked Warrior
+Computer picked Mage#
+
+Warrior wins! 
+Mage died!
+
+Refefeer picked Mage
+Computer picked Hunter
+
+Hunter wins! 
+Mage died!
+
+FFEGEG picked Mage
+Computer picked Hunter
+
+Hunter wins! 
+Mage died!
+
+fegmus picked Warrior
+Computer picked Mage
+
+Warrior wins! 
+Mage died!
+

@@ -28,12 +28,18 @@ public class Server {
                     String message;
 
                     while ((message = inputReader.readLine()) != null) {
+                        if (message.contains("#")) {
+                            String[] parts = message.split("#", 2);
 
                         Files.writeString(
                                 file,
-                                message.split("#")[0] + "\n" + message.split("#")[1] + "\n\n",
+                                parts[0] + "\n" + parts[1] + "\n\n",
+                                StandardOpenOption.CREATE,
                                 StandardOpenOption.APPEND
                         );
+                        } else {
+                            System.out.println("Invalid message from client!");
+                        }
 
                         System.out.println("Saved results!");
                         outputWriter.println("Battle is saved in file");
