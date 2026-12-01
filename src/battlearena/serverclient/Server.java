@@ -37,12 +37,12 @@ public class Server {
                                 StandardOpenOption.CREATE,
                                 StandardOpenOption.APPEND
                         );
+                        System.out.println("Saved results!");
+                        outputWriter.println("Battle is saved in file");
+
                         } else {
                             System.out.println("Invalid message from client!");
                         }
-
-                        System.out.println("Saved results!");
-                        outputWriter.println("Battle is saved in file");
                     }
                     System.out.println("Client disconnected");
 
@@ -56,4 +56,3 @@ public class Server {
         }
     }
 }
-
